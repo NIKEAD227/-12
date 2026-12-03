@@ -1,24 +1,30 @@
 import tkinter
 window = tkinter.Tk()
-window.title('Кольори')
-window['bg'] = 'green'
+window.title ('Кольори')
+window['bg']= 'green'
 window.geometry('500x350')
 def button1_click():
-window['bg'] = 'blue'
+window['bg']= 'blue'
 def button2_click():
-window['bg'] = 'yellow'
+window['bg']= 'yellow'
 def button3_click():
-label1['bg'] = 'green'
+label1['bg']= 'green'
 def button4_click():
-label1['fg'] = 'red'
-button1 = tkinter.Button(window, text='Синій фон вікна', width=25, height=1, font='Arial 14', command=button1_click)
+label1['fg']= 'red'
+button1 = tkinter.Button(window, text='Синій фон вікна',
+width=25, height=1, font='Arial 14', command=button1_click)
 button1.pack()
-button2 = tkinter.Button(window, text='Жовтий фон вікна', width=25, height=1, font='Arial 14', command=button2_click)
+button2 = tkinter.Button(window, text='Жовтий фон вікна',
+width=25, height=1, font='Arial 14', command=button2_click)
 button2.pack()
-button3 = tkinter.Button(window, text='Зелений фон напису', width=25, height=1, font='Arial 14', command=button3_click)
+button3 = tkinter.Button(window, text='Зелений фон напису',
+width=25, height=1,
+font='Arial 14', command=button3_click)
 button3.pack()
-button4 = tkinter.Button(window, text='Червоний колір шрифту напису', width=25, height=1, font='Arial 14', command=button4_click)
+button4 = tkinter.Button(window, text='Червоний колір шрифту напису',
+width=25, height=1, font='Arial 14', command=button4_click)
 button4.pack()
-label1 = tkinter.Label(window, text='Кольоровий напис', width=30, height=3, bg='gray', fg='yellow', font='Arial 24')
+label1 = tkinter.Label (window, text='Кольоровий напис', width=30,
+height=3, bg='gray', fg='yellow', font='Arial 24')
 label1.pack()
 window.mainloop()
